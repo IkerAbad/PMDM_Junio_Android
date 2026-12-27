@@ -11,7 +11,7 @@ App Android en Kotlin (mayo de 2023, ciclo de DAM, módulo de programación mult
 - Código de Room y Retrofit para consultar libros por ISBN, pero está todo comentado: no se usa.
 - Limitaciones: la pantalla de detalle siempre enseña la primera película, porque el listado no le pasa cuál se ha pulsado. Los nombres de paquete son `es.davidcorcuera.ordinaria2023` (carpetas, `applicationId`) y `...ordinaria20231` (declaraciones `package` y manifiesto); no los he tocado.
 
-No lo he compilado ni ejecutado desde aquí (no tengo Android SDK). Se abre con Android Studio.
+Se abre con Android Studio. GitHub Actions compila la app en cada cambio.
 
 ## Licencia
 
@@ -32,7 +32,7 @@ An Android app in Kotlin (May 2023, DAM vocational course, mobile development mo
 - Room and Retrofit code to look up books by ISBN, but it is all commented out and unused.
 - Limitations: the detail screen always shows the first movie, because the list does not pass it which one was tapped. The package names are `es.davidcorcuera.ordinaria2023` (folders, `applicationId`) and `...ordinaria20231` (`package` declarations and manifest); I have not changed them.
 
-I have not compiled or run it from here (no Android SDK). Open it with Android Studio.
+Open it with Android Studio. GitHub Actions builds the app on every change.
 
 ## License
 
